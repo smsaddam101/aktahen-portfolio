@@ -203,13 +203,13 @@ footer .flogo{font-family:Poppins;font-weight:800;font-size:22px;color:var(--nav
 .vid-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
 .vid-card{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(7,28,92,.35);border:2px solid #fff;display:flex;flex-direction:column;transition:transform .25s}
 .vid-card:hover{transform:translateY(-5px)}
-.vid-card iframe{width:100%;height:560px;border:0;display:block;background:#111}
+.vid-card video{width:100%;height:520px;border:0;display:block;background:#111;object-fit:contain}
 .vid-cap{padding:14px 16px 16px;display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
 .vid-cap b{color:var(--navy);font-size:16px}
 .vid-cap a{font-weight:700;font-size:14px;color:#fff;background:linear-gradient(135deg,#111,#444);padding:7px 14px;border-radius:999px;text-decoration:none;white-space:nowrap}
 .vid-cap a:hover{opacity:.85}
 @media(max-width:1024px){.vid-grid{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:560px){.vid-grid{grid-template-columns:1fr}.vid-card iframe{height:540px}}
+@media(max-width:560px){.vid-grid{grid-template-columns:1fr}.vid-card video{height:480px}}
 </style>
 </head>
 <body>
@@ -296,14 +296,17 @@ footer .flogo{font-family:Poppins;font-weight:800;font-size:22px;color:var(--nav
 
 <section id="videos">
  <div class="wrap">
-  <div class="sec-head reveal"><span class="kicker">🎵 আমার কাজের ভিডিও</span><h2>আমার এডিট করা <span class="grad">ভিডিওগুলো</span> দেখুন</h2><p>TikTok-এ আমার কাজের কিছু নমুনা — ভিডিওতে ক্লিক করলেই এখানেই চলবে।</p></div>
+  <div class="sec-head reveal"><span class="kicker">🎬 আমার কাজের ভিডিও</span><h2>আমার এডিট করা <span class="grad">ভিডিওগুলো</span> দেখুন</h2><p>আমার কাজের কিছু নমুনা — প্লে করে দেখুন।</p></div>
   <div class="vid-grid">
-   <div class="vid-card reveal"><iframe src="https://www.tiktok.com/embed/v2/7655643528403569940" title="All Video 😂" loading="lazy" allowfullscreen allow="encrypted-media; fullscreen"></iframe><div class="vid-cap"><b>All Video 😂</b><a href="https://www.tiktok.com/@ak.tahen/video/7655643528403569940" target="_blank" rel="noopener">TikTok-এ দেখুন ↗</a></div></div>
-   <div class="vid-card reveal"><iframe src="https://www.tiktok.com/embed/v2/7606740229482892564" title="My College 👍" loading="lazy" allowfullscreen allow="encrypted-media; fullscreen"></iframe><div class="vid-cap"><b>My College 👍</b><a href="https://www.tiktok.com/@ak.tahen/video/7606740229482892564" target="_blank" rel="noopener">TikTok-এ দেখুন ↗</a></div></div>
-   <div class="vid-card reveal"><iframe src="https://www.tiktok.com/embed/v2/7722479689838923029" title="I am a Video Editor, my portfolio 👍" loading="lazy" allowfullscreen allow="encrypted-media; fullscreen"></iframe><div class="vid-cap"><b>I am a Video Editor, my portfolio 👍</b><a href="https://www.tiktok.com/@ak.tahen/video/7722479689838923029" target="_blank" rel="noopener">TikTok-এ দেখুন ↗</a></div></div>
-   <div class="vid-card reveal"><iframe src="https://www.tiktok.com/embed/v2/7718734386954374401" title="AI Video 😂" loading="lazy" allowfullscreen allow="encrypted-media; fullscreen"></iframe><div class="vid-cap"><b>AI Video 😂</b><a href="https://www.tiktok.com/@ak.tahen/video/7718734386954374401" target="_blank" rel="noopener">TikTok-এ দেখুন ↗</a></div></div>
-   <div class="vid-card reveal"><iframe src="https://www.tiktok.com/embed/v2/7717636698900860180" title="Dream Video 👍" loading="lazy" allowfullscreen allow="encrypted-media; fullscreen"></iframe><div class="vid-cap"><b>Dream Video 👍</b><a href="https://www.tiktok.com/@ak.tahen/video/7717636698900860180" target="_blank" rel="noopener">TikTok-এ দেখুন ↗</a></div></div>
-   <div class="vid-card reveal"><iframe src="https://www.tiktok.com/embed/v2/7717634427316112646" title="Now Contact 👇" loading="lazy" allowfullscreen allow="encrypted-media; fullscreen"></iframe><div class="vid-cap"><b>Now Contact 👇</b><a href="https://www.tiktok.com/@ak.tahen/video/7717634427316112646" target="_blank" rel="noopener">TikTok-এ দেখুন ↗</a></div></div>
+   <div class="vid-card reveal"><video src="videos/work-01.mp4" poster="videos/work-01.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ১</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-02.mp4" poster="videos/work-02.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ২</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-03.mp4" poster="videos/work-03.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৩</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-04.mp4" poster="videos/work-04.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৪</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-05.mp4" poster="videos/work-05.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৫</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-06.mp4" poster="videos/work-06.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৬</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-07.mp4" poster="videos/work-07.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৭</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-08.mp4" poster="videos/work-08.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৮</b></div></div>
+   <div class="vid-card reveal"><video src="videos/work-09.mp4" poster="videos/work-09.jpg" controls preload="none" playsinline></video><div class="vid-cap"><b>কাজের নমুনা ৯</b></div></div>
   </div>
  </div>
 </section>
